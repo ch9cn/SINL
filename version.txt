@@ -1,3 +1,3 @@
-2
+xinmiml
 https://github.com/ch9cn/SINL/releases/download/AI%E5%8A%A9%E6%89%8B/v1.0.beta.apk
-v1.0.beta 测试版
+xinmiml 测试版
