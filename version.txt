@@ -1,1 +1,3 @@
-https://github.com/ch9cn/sinl/releases/download/v1.0Beta/AI_1.0.apk
+2
+https://github.com/ch9cn/SINL/releases/download/AI%E5%8A%A9%E6%89%8B/v1.0.beta.apk
+v1.0.beta 测试版
